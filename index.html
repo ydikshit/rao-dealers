@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <title>Rao Dealers | Used Cars Buy & Sell</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body{
+      margin:0;
+      font-family: Arial, sans-serif;
+      background:#f4f6f8;
+    }
+    header{
+      background:#0f172a;
+      color:white;
+      padding:20px;
+      text-align:center;
+    }
+    nav{
+      background:#1e293b;
+      padding:10px;
+      text-align:center;
+    }
+    nav a{
+      color:white;
+      margin:0 15px;
+      text-decoration:none;
+      font-weight:bold;
+    }
+    .container{
+      padding:20px;
+    }
+    .card{
+      background:white;
+      padding:15px;
+      margin-bottom:20px;
+      border-radius:8px;
+      box-shadow:0 2px 5px rgba(0,0,0,0.1);
+    }
+    .price{
+      color:green;
+      font-size:18px;
+      font-weight:bold;
+    }
+    button{
+      background:#2563eb;
+      color:white;
+      border:none;
+      padding:10px 15px;
+      border-radius:5px;
+      cursor:pointer;
+    }
+    footer{
+      background:#0f172a;
+      color:white;
+      text-align:center;
+      padding:15px;
+    }
+    input, textarea{
+      width:100%;
+      padding:8px;
+      margin-bottom:10px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Rao Dealers</h1>
+  <p>Owner: Dikshit Yadav</p>
+  <p>Used Cars Buy & Sell | Narnaul, Haryana</p>
+</header>
+
+<nav>
+  <a href="#">Home</a>
+  <a href="#buy">Buy Car</a>
+  <a href="#sell">Sell Car</a>
+  <a href="#chat">Chat</a>
+</nav>
+
+<div class="container">
+
+  <div class="card" id="buy">
+    <h2>Available Car (Sample)</h2>
+    <p><b>Car:</b> Maruti Swift</p>
+    <p><b>Year:</b> 2016</p>
+    <p><b>KM:</b> 55,000</p>
+    <p class="price">₹3,80,000</p>
+    <button>Chat on Website</button>
+  </div>
+
+  <div class="card" id="sell">
+    <h2>Sell Your Car</h2>
+    <p>Apni car bechna chahte ho?</p>
+    <p><b>Message ke liye Instagram DM karein:</b></p>
+    <p>
+      <a href="https://instagram.com/ahir_01556" target="_blank">
+        @ahir_01556
+      </a>
+    </p>
+    <button onclick="window.open('https://instagram.com/ahir_01556')">
+      Open Instagram
+    </button>
+  </div>
+
+  <div class="card" id="chat">
+    <h2>Website Chat (Simple)</h2>
+    <p>Yahin message likhiye:</p>
+    <form>
+      <input type="text" placeholder="Aapka Naam">
+      <textarea placeholder="Aapka Message"></textarea>
+      <button type="button">Send</button>
+    </form>
+    <p style="font-size:12px;opacity:0.7;">
+      Note: Final deal Instagram DM par hogi
+    </p>
+  </div>
+
+</div>
+
+<footer>
+  <p>© 2026 Rao Dealers | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
